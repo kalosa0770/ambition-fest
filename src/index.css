@@ -1,0 +1,30 @@
+@import "tailwindcss";
+/* Import Montserrat for Headings and Raleway for Body */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Raleway:wght@300;400;500;600&display=swap');
+
+@theme {
+  /* Font Definitions */
+  --font-display: "Montserrat", sans-serif;
+  --font-body: "Raleway", sans-serif;
+
+  /* Brand Colors */
+  --color-gold: #D4AF37;
+  --color-dark: #0A0A0A;
+  --color-surface: #1A1A1A;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-dark text-zinc-400 antialiased;
+  }
+
+  /* Montserrat for all-caps authority */
+  h1, h2, h3, .nav-link {
+    @apply font-display font-black uppercase tracking-tighter text-white;
+  }
+
+  /* Raleway for readability with a touch of class */
+  p, span, li {
+    @apply font-body font-medium leading-relaxed;
+  }
+}
