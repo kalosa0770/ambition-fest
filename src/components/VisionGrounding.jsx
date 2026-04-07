@@ -1,34 +1,34 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Leaf, Cpu, Zap, Palette, BarChart4, Compass } from 'lucide-react';
+import { Compass } from 'lucide-react';
 
 const sectors = [
   { 
     name: "Agro-Processing", 
     desc: "Moving from primary production to high-value food innovation and export.",
-    icon: <Leaf size={20} />
+    image: "https://plus.unsplash.com/premium_photo-1664299340308-edbfad9f5cd6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YWdybyUyMHByb2Nlc3Npbmd8ZW58MHx8MHx8fDA%3D"
   },
   { 
     name: "MinTech", 
     desc: "Digitalizing the mineral value chain for transparency and local ownership.",
-    icon: <Cpu size={20} />
+    image: "https://images.unsplash.com/photo-1736664031800-d0536b1c1ec0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bWluZSUyMHRlY2h8ZW58MHx8MHx8fDA%3D"
   },
   { 
     name: "Renewable Energy", 
     desc: "Powering the new economy through sustainable, decentralized energy systems.",
-    icon: <Zap size={20} />
+    image: "https://plus.unsplash.com/premium_photo-1679917152396-4b18accacb9d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmVuZXdhYmxlJTIwZW5lcmd5fGVufDB8fDB8fHww"
   },
   { 
     name: "Creative Economy", 
     desc: "Monetizing national narrative through film, design, and digital media.",
-    icon: <Palette size={20} />
+    image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=1200&auto=format&fit=crop"
   }
 ];
 
 export default function VisionGrounding() {
   return (
-    <section className="py-24 bg-dark relative overflow-hidden">
-      {/* Background Graphic: Subtle 8th NDP Reference */}
+    <section className="py-24 bg-dark relative overflow-hidden border-t border-zinc-900">
+      {/* Background Graphic */}
       <div className="absolute top-0 right-0 p-20 opacity-[0.02] pointer-events-none">
         <Compass size={400} strokeWidth={1} className="text-gold" />
       </div>
@@ -47,48 +47,72 @@ export default function VisionGrounding() {
             </p>
           </div>
           
-          <div className="lg:w-1/2 grid grid-cols-2 gap-4">
+          <div className="lg:w-1/2 grid grid-cols-2 gap-4 w-full">
             <div className="p-8 bg-surface border border-zinc-800">
-              <div className="text-3xl font-display font-black text-white mb-1">60%+</div>
+              <div className="text-3xl font-display font-black text-white mb-1 tracking-tighter">60%+</div>
               <div className="text-[10px] font-display text-gold uppercase tracking-widest">Under Age 25</div>
-              <p className="text-xs text-zinc-500 mt-2 font-body">The Demographic Imperative</p>
+              <p className="text-xs text-zinc-500 mt-2 font-body italic">The Demographic Imperative</p>
             </div>
             <div className="p-8 bg-surface border border-zinc-800">
-              <div className="text-3xl font-display font-black text-white mb-1">8th NDP</div>
+              <div className="text-3xl font-display font-black text-white mb-1 tracking-tighter">8th NDP</div>
               <div className="text-[10px] font-display text-gold uppercase tracking-widest">Sector Alignment</div>
-              <p className="text-xs text-zinc-500 mt-2 font-body">The Diversification Mandate</p>
+              <p className="text-xs text-zinc-500 mt-2 font-body italic">The Diversification Mandate</p>
             </div>
           </div>
         </div>
 
-        {/* Sector Grid */}
-        <div className="grid md:grid-cols-4 gap-1">
+        {/* Sector Grid with Interactive Images */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {sectors.map((sector, index) => (
             <motion.div 
               key={index}
-              whileHover={{ backgroundColor: "rgba(212, 175, 55, 0.05)" }}
-              className="p-10 bg-surface/50 border border-zinc-800 group transition-all"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: index * 0.1 }}
+              viewport={{ once: true }}
+              className="relative aspect-[4/5] overflow-hidden border border-zinc-900 group cursor-default shadow-2xl"
             >
-              <div className="text-gold mb-6 group-hover:scale-110 transition-transform">
-                {sector.icon}
+              {/* Background Image Layer */}
+              <img 
+                src={sector.image} 
+                alt={sector.name} 
+                className="absolute inset-0 w-full h-full object-cover brightness-80 group-hover:grayscale-0 group-hover:brightness-100 group-hover:scale-105 transition-all duration-1000"
+              />
+              
+              {/* Overlay Gradient */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent p-8 flex flex-col justify-end z-10">
+                <h4 className="font-display text-sm font-bold text-white mb-3 uppercase tracking-[0.2em] group-hover:text-gold transition-colors">
+                  {sector.name}
+                </h4>
+                <div className="h-px w-0 group-hover:w-full bg-gold/50 transition-all duration-700 mb-4" />
+                <p className="font-body text-zinc-400 text-xs leading-relaxed opacity-0 group-hover:opacity-100 translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                  {sector.desc}
+                </p>
               </div>
-              <h4 className="font-display text-sm font-bold text-white mb-4 uppercase tracking-widest">
-                {sector.name}
-              </h4>
-              <p className="font-body text-zinc-500 text-xs leading-relaxed group-hover:text-zinc-300 transition-colors">
-                {sector.desc}
-              </p>
+
+              {/* Sector Number Accent */}
+              <div className="absolute top-6 left-6 z-20 pointer-events-none">
+                 <span className="font-display text-white/10 text-4xl font-black italic">0{index + 1}</span>
+              </div>
             </motion.div>
           ))}
         </div>
         
-        {/* The "Missing Middle" Callout */}
-        <div className="mt-16 p-8 bg-gold/5 border border-gold/20 text-center">
-          <p className="font-display text-gold text-[10px] tracking-[0.3em] uppercase mb-2">The Mission</p>
-          <p className="font-body text-zinc-300 text-sm max-w-2xl mx-auto">
-            Bridging the <strong>"Missing Middle"</strong> by de-risking ventures and aggregating capital from corporates and the diaspora.
-          </p>
-        </div>
+        {/* The Strategic Mission Callout */}
+        <motion.div 
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className="mt-16 p-10 bg-gold/5 border border-gold/20 text-center relative overflow-hidden"
+        >
+          <div className="relative z-10">
+            <p className="font-display text-gold text-[10px] tracking-[0.4em] uppercase mb-4">The Strategic Mission</p>
+            <p className="font-body text-zinc-300 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
+              Bridging the <strong className="text-white">"Missing Middle"</strong> by de-risking ventures and aggregating capital from corporates and the diaspora.
+            </p>
+          </div>
+          <div className="absolute -top-24 -left-24 w-48 h-48 bg-gold/10 blur-[100px] rounded-full" />
+        </motion.div>
       </div>
     </section>
   );
