@@ -15,7 +15,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="container mx-auto px-6 z-10 flex-1 flex flex-col items-start justify-end pb-24 text-left">
+      <div className="container mx-auto px-6 z-10 md:py-40 py-2 flex-1 flex flex-col items-start justify-end text-left">
 
         {/* Main Headline */}
         <motion.div

@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Shield, ArrowRight} from 'lucide-react';
 // Assets
-import portrait1 from '../assets/portrait1.jpg';
-import portrait2 from '../assets/portrait2.jpg';
-import portrait3 from '../assets/portrait3.jpg';
+import portrait1 from '../assets/fintech.jpeg';
+import portrait2 from '../assets/agritech.jpeg';
+import portrait3 from '../assets/builder.jpg';
 
 const builders = [
   { 
@@ -34,8 +34,8 @@ export default function BuildersOfConsequence() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="mb-20">
           <p className="font-display text-gold text-xs tracking-[0.4em] mb-4 uppercase">Pillar II: The Founder's Forge</p>
-          <h2 className="text-4xl md:text-7xl font-black text-white leading-[0.9] tracking-tighter uppercase">
-            Builders of <br/> <span className="text-gold">Consequence.</span>
+          <h2 className="text-4xl md:text-6xl font-black text-white leading-[0.9] tracking-tighter uppercase">
+            Builders of <br/>Consequence
           </h2>
         </div>
 
@@ -45,7 +45,7 @@ export default function BuildersOfConsequence() {
           <div className="lg:col-span-5 bg-gold p-12 flex flex-col justify-between relative order-2 lg:order-1">
             <div className="relative z-10">
               <Shield size={44} className="text-black mb-10 opacity-90" />
-              <h3 className="font-display text-4xl font-black text-black leading-tight mb-8 tracking-tighter">
+              <h3 className="font-display text-2xl font-black text-black leading-tight mb-8 tracking-tighter">
                 FORGING THE <br/> NEW INSTITUTIONS.
               </h3>
               <div className="space-y-6 font-body text-black/80 text-sm font-medium leading-relaxed max-w-sm">
@@ -62,10 +62,10 @@ export default function BuildersOfConsequence() {
               <div className="flex justify-between items-end">
                 <div>
                   <p className="text-[10px] font-display font-bold text-black/50 tracking-widest uppercase mb-1">Access Tier</p>
-                  <p className="text-3xl font-display font-black text-black">ZMW 17,500</p>
+                  <p className="text-2xl font-display font-black text-black">ZMW 17,500</p>
                 </div>
                 <button className="bg-black text-white p-4 hover:bg-zinc-900 transition-colors">
-                  <ArrowRight size={20} />
+                  <ArrowRight size={14} />
                 </button>
               </div>
             </div>
@@ -86,7 +86,7 @@ export default function BuildersOfConsequence() {
                   <img 
                     src={builder.img} 
                     alt={builder.name} 
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
+                    className="w-full h-full object-cover group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000"
                   />
                   
                   {/* Hover Overlay */}
@@ -110,17 +110,14 @@ export default function BuildersOfConsequence() {
             >
               <img 
                 src={portrait3} 
-                className="w-full h-full object-cover grayscale opacity-20 group-hover:opacity-50 transition-opacity duration-700" 
+                className="w-full h-full object-cover transition-opacity duration-700" 
                 alt="Collective" 
               />
               <div className="absolute inset-0 flex items-center justify-between px-10">
                 <h5 className="font-display text-white text-xl font-black uppercase tracking-tighter max-w-[200px]">
-                  The Collective <span className="text-gold">Refinery.</span>
+                  Be The Builder Of <span className="text-gold">Consequence </span>
                 </h5>
-                <div className="hidden md:block h-px w-24 bg-zinc-800" />
-                <p className="hidden md:block font-body text-zinc-500 text-[10px] tracking-widest uppercase">
-                    Selection Phase: 2026
-                </p>
+                
               </div>
             </motion.div>
           </div>

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Mail, MapPin, Globe, ArrowUpRight } from 'lucide-react';
+import logo from '../assets/ambition-fest-logo.jpeg';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,20 +13,20 @@ export default function Footer() {
           {/* Brand Identity */}
           <div className="lg:col-span-2">
             <img 
-              src="https://res.cloudinary.com/dn7esger9/image/upload/v1774406117/BOC-Black_tedsrz.png" 
+              src={logo} 
               alt="BOC" 
-              className="h-10 mb-8 opacity-90"
+              className="h-14 mb-8 opacity-90"
             />
-            <p className="font-body text-zinc-500 text-sm max-w-sm leading-relaxed mb-8">
+            <p className="font-body text-white text-sm max-w-sm leading-relaxed mb-8">
               The infrastructure of ambition is here. The forge, the narrative, the marketplace, the covenant. What remains is you.
             </p>
-            <div className="flex gap-4">
-              {['LinkedIn', 'Instagram', 'X'].map((social) => (
+            {/* <div className="flex gap-4">
+              {['LinkedIn', 'Instagram', 'Facebook'].map((social) => (
                 <a key={social} href="#" className="font-display text-[10px] tracking-widest text-zinc-600 hover:text-gold transition-colors uppercase">
                   {social}
                 </a>
               ))}
-            </div>
+            </div> */}
           </div>
 
           {/* Contact Details from Slide 38-40 */}
@@ -77,14 +78,10 @@ export default function Footer() {
         </div>
 
         {/* Final Bottom Bar */}
-        <div className="pt-12 border-t border-zinc-900 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="font-display text-zinc-700 text-[10px] tracking-[0.4em] uppercase text-center md:text-left">
-            © {currentYear} Builders of Consequence • Studio X Capital & Stratosphere
+        <div className="pt-12 border-t border-zinc-900 flex justify-center items-center ">
+          <p className="font-display text-white text-[10px] tracking-[0.4em] uppercase text-center md:text-left">
+            © {currentYear} Ambition Fest • All rights reserved
           </p>
-          <div className="flex gap-8">
-            <a href="#" className="font-display text-zinc-700 text-[10px] tracking-widest hover:text-zinc-400 transition-colors uppercase">Privacy</a>
-            <a href="#" className="font-display text-zinc-700 text-[10px] tracking-widest hover:text-zinc-400 transition-colors uppercase">Terms</a>
-          </div>
         </div>
       </div>
     </footer>

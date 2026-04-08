@@ -1,6 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Raleway:wght@300;400;500;600&display=swap');
 @import "tailwindcss";
 /* Import Montserrat for Headings and Raleway for Body */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Raleway:wght@300;400;500;600&display=swap');
+
 
 @theme {
   /* Font Definitions */

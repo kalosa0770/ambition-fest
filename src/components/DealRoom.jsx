@@ -36,9 +36,9 @@ export default function DealRoom() {
               <p className="font-display text-gold text-xs tracking-[0.4em] mb-6 uppercase">
                 Pillar IV: The Transaction Engine
               </p>
-              <h2 className="text-5xl md:text-8xl font-black text-white leading-[0.85] tracking-tighter mb-8">
+              <h2 className="text-4xl md:text-6xl font-black text-white leading-[0.85] tracking-tighter mb-8">
                 THE AMBITION <br />
-                <span className="text-gold">DEAL ROOM.</span>
+                DEAL ROOM
               </h2>
               <p className="font-body text-zinc-400 text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
                 "Where preparation meets opportunity. Converting forged ambition into signed deals, invested capital, and launched partnerships."
@@ -84,8 +84,8 @@ export default function DealRoom() {
                 <h3 className="font-display text-zinc-400 text-xs tracking-widest uppercase mb-4">
                   Targeted Commitments
                 </h3>
-                <div className="text-6xl md:text-7xl font-black text-white tracking-tighter">
-                  <span className="text-gold text-3xl md:text-4xl align-top mr-1">$</span>
+                <div className="text-4xl md:text-6xl font-black text-white tracking-tighter">
+                  <span className="text-white text-2xl md:text-4xl align-top mr-1">$</span>
                   15—25M
                 </div>
               </div>

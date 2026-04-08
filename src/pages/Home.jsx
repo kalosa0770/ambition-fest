@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import NarrativeSoul from '../components/NarrativeSoul';
@@ -12,12 +13,23 @@ import Countdown from '../components/CountDown'; // Ensure casing matches filena
 import AmbitionClass from '../components/AmbitionClass';
 
 export default function Home() {
+
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
     <div className="bg-dark min-h-screen">
       {/* GLOBAL HEADER: Pinned to the top */}
       <header className="fixed top-0 left-0 w-full z-[100]">
         {/* Top Strip: Countdown */}
-        <div className="bg-black py-2.5 border-b border-zinc-900 flex justify-center items-center">
+        <div className={` ${isScrolled ? 'bg-dark/95 backdrop-blur-xl' : 'bg-dark/70 backdrop-blur-xl'} py-2.5 border-b border-transparent flex justify-center items-center`}>
           <Countdown />
         </div>
         
@@ -29,7 +41,7 @@ export default function Home() {
         We add pt-32 (padding-top) so the Hero isn't hidden 
         under the fixed header.
       */}
-      <main className="pt-20 md:pt-32">
+      <main className="pt-0">
         <Hero />
         <NarrativeSoul />
         <FoundersForge />

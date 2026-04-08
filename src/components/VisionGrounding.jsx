@@ -40,7 +40,7 @@ export default function VisionGrounding() {
               The Zambian Context
             </p>
             <h2 className="text-4xl md:text-6xl font-black text-white leading-none mb-8 uppercase tracking-tighter">
-              GROUNDING THE <br/> <span className="text-zinc-600">VISION.</span>
+              GROUNDING THE <br/>VISION
             </h2>
             <p className="font-body text-zinc-400 text-lg leading-relaxed italic border-l-2 border-gold pl-6">
               "Ambition in isolation is not enough. We align with the 8th National Development Plan to catalyze the sectors that define our future."
@@ -49,14 +49,14 @@ export default function VisionGrounding() {
           
           <div className="lg:w-1/2 grid grid-cols-2 gap-4 w-full">
             <div className="p-8 bg-surface border border-zinc-800">
-              <div className="text-3xl font-display font-black text-white mb-1 tracking-tighter">60%+</div>
+              <div className="text-xl font-display font-black text-white mb-1 tracking-tighter">60%+</div>
               <div className="text-[10px] font-display text-gold uppercase tracking-widest">Under Age 25</div>
-              <p className="text-xs text-zinc-500 mt-2 font-body italic">The Demographic Imperative</p>
+              <p className="text-[10px] text-zinc-500 mt-2 font-body italic">The Demographic Imperative</p>
             </div>
             <div className="p-8 bg-surface border border-zinc-800">
-              <div className="text-3xl font-display font-black text-white mb-1 tracking-tighter">8th NDP</div>
+              <div className="text-xl font-display font-black text-white mb-1 tracking-tighter">8th NDP</div>
               <div className="text-[10px] font-display text-gold uppercase tracking-widest">Sector Alignment</div>
-              <p className="text-xs text-zinc-500 mt-2 font-body italic">The Diversification Mandate</p>
+              <p className="text-[10px] text-zinc-500 mt-2 font-body italic">The Diversification Mandate</p>
             </div>
           </div>
         </div>

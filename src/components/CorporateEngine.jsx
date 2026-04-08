@@ -1,14 +1,37 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Building2, BarChart3, ShieldCheck, Zap, Users, TrendingUp } from 'lucide-react';
+import { Building2, BarChart3, ShieldCheck, Zap, Users, TrendingUp, Network, BookOpen } from 'lucide-react';
 
 const stats = [
-  { label: 'C-Suite Leaders', value: '30+', icon: <Users size={20} /> },
+  { label: 'C-Suite Leaders', value: '30', icon: <Users size={20} /> },
   { label: 'Scaling Capacity', value: 'High', icon: <TrendingUp size={20} /> },
-  { label: 'Investment Focus', value: 'B2B/ESG', icon: <Building2 size={20} /> }
+  { label: 'Market Access', value: 'Global', icon: <Building2 size={20} /> }
 ];
 
 export default function CorporateEngine() {
+  const corporateFeatures = [
+    { 
+      title: "From Balance Sheets to Legacy", 
+      desc: "Aligning corporate resources with national development priorities to deliver both financial returns and national impact.",
+      icon: <ShieldCheck className="text-gold" size={24} />
+    },
+    { 
+      title: "Venture Structuring Playbooks", 
+      desc: "Frameworks for spin-offs, joint ventures, M&A, and strategic partnerships to drive innovation from within.",
+      icon: <BookOpen className="text-gold" size={24} />
+    },
+    { 
+      title: "The 'Corp-Ups' Model", 
+      desc: "Equipping leaders to partner with, acquire, or scale alongside innovators to launch market-creating ventures.",
+      icon: <Zap className="text-gold" size={24} />
+    },
+    { 
+      title: "Public-Private Nexus", 
+      desc: "Navigating Public-Private Partnerships (PPPs) and development finance to catalyze large-scale national projects.",
+      icon: <Network className="text-gold" size={24} />
+    }
+  ];
+
   return (
     <section id="corporate" className="py-24 bg-dark relative border-t border-zinc-900">
       <div className="max-w-7xl mx-auto px-6">
@@ -24,44 +47,22 @@ export default function CorporateEngine() {
               Pillar III: The Corporate Engine
             </p>
             <h2 className="text-4xl md:text-6xl font-black text-white leading-none mb-8 uppercase tracking-tighter">
-              Institutional <br/> <span className="text-zinc-600">Ambition.</span>
+              The Corporate <br/>Engine
             </h2>
-            <p className="font-body text-zinc-400 text-lg leading-relaxed mb-10 max-w-xl">
-              "Will you be the corporation that builds beyond its balance sheet?" 
-              <br/><br/>
-              A specialized immersion for 30 C-suite leaders and senior executives, aligning boardroom strategy with national progress through the <strong>Corp-Up Model</strong>.
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {stats.map((stat, i) => (
-                <div key={i} className="p-6 bg-surface border border-zinc-800 rounded-sm">
-                  <div className="text-gold mb-3">{stat.icon}</div>
-                  <div className="text-2xl font-display font-black text-white">{stat.value}</div>
-                  <div className="text-[10px] font-display text-zinc-500 uppercase tracking-widest">{stat.label}</div>
-                </div>
-              ))}
+           
+            {/* Strategic Role Callout */}
+            <div className="p-8 bg-zinc-900/50 border-l-2 border-gold relative overflow-hidden">
+               <h5 className="text-gold font-display text-[10px] tracking-[0.3em] uppercase mb-4">Strategic Role</h5>
+               <p className="font-body text-zinc-300 text-sm leading-relaxed italic relative z-10">
+                "Mobilizes the capital, market access, and strategic capacity of Zambia’s corporate sector, turning passive clients into active co-architects of the new economy with clear mandates for the Deal Room."
+               </p>
+               <div className="absolute top-[-20%] right-[-10%] text-[120px] font-black text-white/[0.02] pointer-events-none">ROLE</div>
             </div>
           </motion.div>
 
-          {/* Right Side: The "Corp-Up" Features */}
+          {/* Right Side: Features List */}
           <div className="space-y-4">
-            {[
-              { 
-                title: "The Corporate Forge", 
-                desc: "Equipping leaders to navigate the 'Missing Middle' and integrate startup agility into corporate structures.",
-                icon: <Zap className="text-gold" size={24} />
-              },
-              { 
-                title: "Supply Chain Integration", 
-                desc: "Direct pathways for scaling local ventures through institutional procurement and ESG alignment.",
-                icon: <BarChart3 className="text-gold" size={24} />
-              },
-              { 
-                title: "Governance & Legacy", 
-                desc: "Transitioning from traditional CSR to systemic impact and generational wealth creation.",
-                icon: <ShieldCheck className="text-gold" size={24} />
-              }
-            ].map((item, index) => (
+            {corporateFeatures.map((item, index) => (
               <motion.div 
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
@@ -75,7 +76,7 @@ export default function CorporateEngine() {
                     {item.icon}
                   </div>
                   <div>
-                    <h4 className="font-display text-lg font-bold text-white mb-2 uppercase tracking-tight group-hover:text-gold transition-colors">
+                    <h4 className="font-display text-xs font-bold text-white mb-2 uppercase tracking-tight group-hover:text-gold transition-colors">
                       {item.title}
                     </h4>
                     <p className="font-body text-zinc-500 text-sm leading-relaxed">
@@ -85,12 +86,6 @@ export default function CorporateEngine() {
                 </div>
               </motion.div>
             ))}
-            
-            <div className="pt-6">
-              <button className="w-full py-5 bg-white text-black font-display font-black text-xs tracking-[0.3em] hover:bg-gold transition-all uppercase">
-                Download Corporate Prospectus
-              </button>
-            </div>
           </div>
 
         </div>

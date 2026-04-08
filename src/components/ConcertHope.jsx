@@ -4,7 +4,7 @@ import { Music, Heart, Sparkles, Anchor } from 'lucide-react';
 
 export default function ConcertHope() {
   return (
-    <section id="concert" className="relative py-32 bg-dark overflow-hidden">
+    <section id="concert" className="relative py-24 bg-dark overflow-hidden">
       {/* Cinematic Background: Golden Dust Effect */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_10%,_var(--color-gold)_0%,_transparent_50%)] opacity-10" />
@@ -19,16 +19,15 @@ export default function ConcertHope() {
             viewport={{ once: true }}
             className="inline-block mb-6"
           >
-            <span className="font-display text-gold text-xs tracking-[0.5em] uppercase px-6 py-2 border border-gold/20 rounded-full">
+            <span className="font-display text-gold text-xs tracking-[0.5em] uppercase px-6 py-2">
               Pillar V: The Spiritual Crescendo
             </span>
           </motion.div>
           
-          <h2 className="font-display text-5xl md:text-8xl font-black text-white leading-none tracking-tighter mb-8">
+          <h2 className="font-display text-4xl md:text-6xl font-black text-white leading-none tracking-tighter mb-8">
             CONCERT OF HOPE <br/>
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold via-yellow-200 to-gold">
-              RENAISSANCE.
-            </span>
+              RENAISSANCE
+
           </h2>
           
           <p className="font-body text-zinc-400 text-lg md:text-2xl max-w-3xl mx-auto font-light leading-relaxed italic">
@@ -77,10 +76,10 @@ export default function ConcertHope() {
           viewport={{ once: true }}
           className="mt-24 text-center border-t border-zinc-900 pt-16"
         >
-          <div className="font-display text-zinc-500 text-[10px] tracking-[0.4em] mb-4 uppercase">Grand Finale</div>
-          <div className="text-white text-4xl font-black font-display tracking-widest mb-8">JUNE 07, 2026</div>
+          <div className="font-display text-white text-[10px] tracking-[0.4em] mb-4 uppercase">READY FOR AMBITION FEST?</div>
+          <div className="text-white text-xl font-black font-display tracking-widest mb-8">28th APRIL - JUNE 07, 2026</div>
           <button className="bg-white hover:bg-gold text-black font-display font-black py-5 px-16 tracking-[0.3em] transition-all duration-500">
-            JOIN THE RENAISSANCE
+            REGISTER NOW
           </button>
         </motion.div>
       </div>

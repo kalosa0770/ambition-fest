@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowRight } from 'lucide-react';
+import logo from '../assets/ambition-fest-logo.jpeg';
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -23,21 +24,18 @@ export default function Navbar() {
   ];
 
   return (
-    /* Changed 'fixed' to 'relative' because it is now wrapped 
-       in a fixed header in Home.jsx 
-    */
     <nav 
-      className={`w-full transition-all duration-500 px-6 md:px-12 ${
-        isScrolled ? 'py-4 bg-dark/95 backdrop-blur-xl border-b border-zinc-800' : 'py-6 bg-transparent'
+      className={`w-full transition-all duration-500 px-6 md:px-12 z-[100] ${
+        isScrolled ? 'py-2 bg-dark/95 backdrop-blur-xl border-b border-transparent' : 'py-2 bg-dark/70 backdrop-blur-xl border-b border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         {/* Logo Section */}
         <div className="flex items-center gap-4">
           <img 
-            src="https://res.cloudinary.com/dn7esger9/image/upload/v1774406117/BOC-Black_tedsrz.png" 
+            src={logo} 
             alt="Ambition Fest 2026" 
-            className="h-7 md:h-9 w-auto object-contain"
+            className={`w-auto object-contain rounded-2xl ${ isScrolled ? 'h-10 md:h-16' : 'h-14 md:h-20' } transition-all duration-500`}
           />
         </div>
 
@@ -65,6 +63,7 @@ export default function Navbar() {
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+
         </button>
       </div>
 
@@ -92,7 +91,7 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block font-display text-4xl font-black text-white hover:text-gold uppercase tracking-tighter"
+                  className="block font-display text-xl font-black text-white hover:text-gold uppercase tracking-tighter"
                 >
                   {link.name}
                 </motion.a>

@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { BookOpen, Users, Trophy, Zap } from 'lucide-react';
 // Assets
-import portrait1 from '../assets/portrait1.jpg';
-import portrait2 from '../assets/portrait2.jpg';
-import portrait3 from '../assets/portrait3.jpg';
+import portrait1 from '../assets/blessing-niniola-POA.webp';
+import portrait2 from '../assets/hero1.png';
+import portrait3 from '../assets/deal-room.jpg';
 
 const features = [
   { icon: <Zap size={18} />, title: "High-Velocity Execution", text: "Moving from idea to infrastructure in 12 weeks." },
@@ -28,8 +28,8 @@ export default function AmbitionClass() {
               <div className="h-px w-8 bg-gold" />
               <span className="font-display text-gold text-[10px] tracking-[0.4em] uppercase">The Masterclass</span>
             </div>
-            <h2 className="text-5xl md:text-7xl font-black text-white uppercase tracking-tighter leading-[0.85] mb-8">
-              Ambition <br /> <span className="text-zinc-700 underline decoration-gold/30">Class.</span>
+            <h2 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter leading-[0.85] mb-8">
+              Ambition <br />Class
             </h2>
             <p className="font-body text-zinc-400 text-lg leading-relaxed italic">
               "A high-stakes learning environment where the curriculum is dictated by the market, and the grades are measured in capital commitments."
@@ -71,11 +71,7 @@ export default function AmbitionClass() {
             viewport={{ once: true }}
             className="absolute top-0 right-0 w-4/5 h-4/5 border border-zinc-800 overflow-hidden"
           >
-            <img src={portrait1} alt="Class Session" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000 scale-110 hover:scale-100" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-8 flex flex-col justify-end">
-                <span className="font-display text-gold text-[10px] tracking-widest mb-2 uppercase">Session 04</span>
-                <p className="font-display text-white text-2xl font-black uppercase tracking-tighter">Capital Structure & Exit</p>
-            </div>
+            <img src={portrait1} alt="Class Session" className="w-full h-full object-cover hover:grayscale-0 transition-all duration-1000 scale-110 hover:scale-100" />
           </motion.div>
 
           {/* Overlapping Small Image 1 */}
@@ -86,7 +82,7 @@ export default function AmbitionClass() {
             viewport={{ once: true }}
             className="absolute bottom-10 left-0 w-1/2 h-1/2 border-4 border-dark z-20 overflow-hidden shadow-2xl"
           >
-            <img src={portrait2} alt="Founder Collab" className="w-full h-full object-cover grayscale" />
+            <img src={portrait2} alt="Founder Collab" className="w-full h-full object-cover" />
           </motion.div>
 
           {/* Overlapping Small Image 2 (Accent) */}
@@ -97,7 +93,7 @@ export default function AmbitionClass() {
             viewport={{ once: true }}
             className="absolute top-1/2 -right-4 w-1/3 h-1/3 border-4 border-dark z-30 overflow-hidden shadow-2xl hidden md:block"
           >
-            <img src={portrait3} alt="Technical Pitch" className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" />
+            <img src={portrait3} alt="Technical Pitch" className="w-full h-full object-cover hover:grayscale-0 transition-all" />
           </motion.div>
 
           {/* Decorative Text */}
